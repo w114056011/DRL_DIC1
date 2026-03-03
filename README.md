@@ -2,6 +2,10 @@
 
 A single-page, responsive web portal designed with a purely futuristic aesthetic. Created for **Li Wei Chiang**.
 
+**Live Demo:** [https://w114056011.github.io/DRL_DIC1/](https://w114056011.github.io/DRL_DIC1/)
+
+![Snapshot](./snapshot.png)
+
 ## Features
 
 - **Futuristic UI/UX**: Sleek dark mode design with neon cyan (`#0ff`) and magenta (`#f0f`) accents.
